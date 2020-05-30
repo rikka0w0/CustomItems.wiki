@@ -22,3 +22,26 @@ Slow II ... II is the amplifier. It makes the effect stronger Default value is 1
 How many SECONDS the effect will last. Default is 20 SECONDS .
 1. `potionEffectProbability`:
 Value Range: (min: 0.0, max: 1.0) - The chance of the potion effect happening when eating the food. The default values is 1.0.
+
+# Example
+```
+{
+...
+    "foods": [
+        {
+            "maxStackSize": 64,
+            "textureName": "banana",
+            "potionEffects": [
+                {
+                    "effect": "fire_resistance"
+                },
+                {
+                    "effect": "jump_boost"
+                }
+            ],
+            "name": "Fire Jumping Banana"
+        }
+    ],
+...
+}
+```
