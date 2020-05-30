@@ -14,8 +14,11 @@
 
 # Run the resource/data generators
 The resource/data generators generate the client-only resource packs (inclduing blockstate definition files, block/item models and localization Json) and data packs (including block loot tables (which Controls the block drops since 1.13) and item/block tags). The generators can be invoked in two different ways:
-1. Changing `generateData` in `customitems-common.toml` and launch the game. 1 for client-only resource packs, 2 for data packs and 3 for both. After a successful data generation, `generateData` will be set back to 0.
-1. Run command `/customitems generate both` inside a game.
+1. Change `generateData` in `customitems-common.toml` and launch the game. 1 for client-only resource packs, 2 for data packs and 3 for both. After a successful data generation, `generateData` will be set back to 0.
+1. Run command `/customitems generate both` inside a game. After the generation, you need to rejoin the world to reload data packs and press `F3+T` to reload resource packs (e.g. textures). 
+
+__Note:__ \
+While the game is running, you cannot add or remove block/items, you can only change a very limit set of properties.
 
 # Folders
 If this is your first installation, lanuch the game and wait until the loading is done, these folders will be created for you:
