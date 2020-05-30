@@ -1,4 +1,4 @@
-Parent tag: "blocks"
+Type tag: "blocks"
 
 # Required fields
 `name`: \
