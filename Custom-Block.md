@@ -59,7 +59,7 @@ If the block breaks when harvested without silkTouch, like glass. Default value 
 1. `canSilkHarvest`: \
 If harvested with a silktouch enchanted tool, will it drop the block or not? Set this to true and it will be destroyed glass like blocks. Default value is false.
 1. `dropItemName`: \
-The name of the item that is dropped when harvesting this block. If there is a item set, the block won`t drop an item block of this block. Example: `"dropItemName": "minecraft:diamond"`.
+The name of the item that is dropped when harvesting this block. If there is a item set, the block wont drop an item block of this block. Example: `"dropItemName": "minecraft:diamond"`.
 
 The these three fields are used for block loot table generation, its combination controls the drop behavior of the block drop:
 ```
@@ -80,3 +80,8 @@ The minimum ammount of items to drop from this block. Default value is 1.
 The maximum ammount of items to drop from this block. Default value is 1.
 1. `eachExtraItemDropChance`
 Value Range: (min: 0, max: 100) - The chance to drop extra item when the correct fortune enchanted tool is used. Default value is 0.
+
+# Block types
+`type`: \
+The type of the block, if omitted, the default value is "normal".
+## Normal
