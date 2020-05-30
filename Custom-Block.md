@@ -72,3 +72,10 @@ dropItemName not set, canSilkHarvest=true , breaks=true : NOTHING        | origi
 dropItemName is set , canSilkHarvest=false, breaks=true : NOTHING        | NOTHING          |
 dropItemName is set , canSilkHarvest=true , breaks=true : NOTHING        | dropItemName     |
 ```
+if `dropItemName` is set, `canSilkHarvest` is set to true and `breaks` is set to false, the following field will be used to generate bonus items:
+1. `minItemDrop`: \
+The minimum ammount of items to drop from this block. Default value is 1.
+1. `maxItemDrop`: \
+The maximum ammount of items to drop from this block. Default value is 1.
+1. `eachExtraItemDropChance`
+Value Range: (min: 0, max: 100) - The chance to drop extra item when the correct fortune enchanted tool is used. Default value is 0.
