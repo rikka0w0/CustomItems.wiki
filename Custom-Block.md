@@ -16,5 +16,6 @@ Same rule applies to sub fields of `multipleTextures`. The `multipleTextures` co
 
 # Other Optional fields
 `creativeTab`: What item group (used to be called a creative tab) the block will show up in. If omitted, the item will be added to the default tab of the mod. \
-`registerOrder`: Controls the order of the item shown in the item group. If omitted, the order is random.
-`maxStackSize`: Value Range: (Min:1, Max:64) - The max stack size. If omitted, default to 64.
+`registerOrder`: Controls the order of the item shown in the item group. If omitted, the order is random. \
+`maxStackSize`: Value Range: (Min:1, Max:64) - The max stack size. If omitted, default to 64. \
+`renderLayer`: On which layer Minecraft should render the block. Valid options are: `solid`(no alpha), `cutout`(fully transparent or opaque), `cutout_mipped`(fully transparent or opaque), `translucent` (true alpha, can handle semi-transpart) and `translucent_no_crumbling`.
