@@ -12,7 +12,7 @@ Set texture of all sides. Format should be "<namespace>:<path>/<textureFileName>
 1. A texture in `.minecraft/resourcepacks/customitems_resources/assets/customitems/textures/block`: `"textureName":"prismarine_bricks"`
 1. A vanilla texture: `"textureName":"minecraft:stone"`
 
-Same rule applies to sub fields of `multipleTextures`. The `multipleTextures` contains 6 sub fields: ypos, yneg, xpos, xneg, zpos and zneg. They controlls the texture of each side of the block. For a normal block, `multipleTextures` takes priority over `textureName`. For other block types, please refer to their sections.
+Same rule applies to sub fields of `multipleTextures`. The `multipleTextures` contains 6 sub fields: ypos, yneg, xpos, xneg, zpos and zneg. They controlls the texture of each side of the block. `multipleTextures` takes priority over `textureName`. __If both fields are unset, the game will use the `registryName` to locate the texture, this is called the default texture.__
 
 # Other Optional fields
 1. `renderLayer`: \
@@ -84,4 +84,15 @@ Value Range: (min: 0, max: 100) - The chance to drop extra item when the correct
 # Block types
 `type`: \
 The type of the block, if omitted, the default value is "normal".
-## Normal
+## `normal`
+A cube occupied the entire 1x1x1 space. The textures are set by `textureName` or `multipleTextures`, `multipleTextures` takes the priority.
+## `falling`
+Similar to `normal`, but affected by gravity like sand and gravel.
+## `fence`, `gate`, `wall` and `trapdoor`
+The textures are set by `textureName`. Or the default texture.
+## `slab` and `stairs`
+The textures can set by `multipleTextures`: yneg for bottom, ypos for top and zneg for sides. Fallback to `textureName` or the default texture is supported.
+## `pane`
+The textures can set by `multipleTextures`: ypos for the front and zneg for edges. Fallback to `textureName` or the default texture is supported.
+## `door`
+The textures can set by `multipleTextures`: ypos for the upper half and yneg for the lower half. Fallback to `textureName` or the default texture is supported, although highly not recommended.
