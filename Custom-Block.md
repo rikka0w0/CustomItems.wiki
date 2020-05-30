@@ -1,3 +1,5 @@
+Parent tag: "blocks"
+
 # Required fields
 `name`: \
 The name of the Block, can be any characters. If This `registryName` is not set, this field should only contains letters (a to z, Both lower and upper cases), numbers, `. `and `_`.
