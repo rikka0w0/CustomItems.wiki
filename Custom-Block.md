@@ -53,6 +53,7 @@ The level of the pickaxe needed to mine the block. This doesn’t apply to shove
 The tool to mine this block, can be: "axe", "pickel" or "shovel".
 
 # Item Drops (Optional, for block loot table generation)
+If the following fields are not set, the block will always drop it self when breaking using the correct tool.
 1. `breaks`: \
 If the block breaks when harvested without silkTouch, like glass. Default value is false.
 1. `canSilkHarvest`: \
