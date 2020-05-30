@@ -1,3 +1,5 @@
+Type tag: "foods"
+
 Food shares commons field with normal items, please refer to [Normal Item](Custom-Item).
 
 # Unique fields
