@@ -15,7 +15,23 @@ Set texture of all sides. Format should be "<namespace>:<path>/<textureFileName>
 Same rule applies to sub fields of `multipleTextures`. The `multipleTextures` contains 6 sub fields: ypos, yneg, xpos, xneg, zpos and zneg. They controlls the texture of each side of the block. For a normal block, `multipleTextures` takes priority over `textureName`. For other block types, please refer to their sections.
 
 # Other Optional fields
-`creativeTab`: What item group (used to be called a creative tab) the block will show up in. If omitted, the item will be added to the default tab of the mod. \
-`registerOrder`: Controls the order of the item shown in the item group. If omitted, the order is random. \
-`maxStackSize`: Value Range: (Min:1, Max:64) - The max stack size. If omitted, default to 64. \
-`renderLayer`: On which layer Minecraft should render the block. Valid options are: `solid`(no alpha), `cutout`(fully transparent or opaque), `cutout_mipped`(fully transparent or opaque), `translucent` (true alpha, can handle semi-transpart) and `translucent_no_crumbling`.
+1. `renderLayer`: \
+On which layer Minecraft should render the block. Valid options are: `solid`(no alpha), `cutout`(fully transparent or opaque), `cutout_mipped`(fully transparent or opaque), `translucent` (true alpha, can handle semi-transpart) and `translucent_no_crumbling`.
+2. `creativeTab`: \
+What item group (used to be called a creative tab) the block will show up in. If omitted, the item will be added to the default tab of the mod. \
+3. `registerOrder`: \
+Controls the order of the item shown in the item group. If omitted, the order is random. \
+4. `maxStackSize`: \
+Value Range: (Min:1, Max:64) - The max stack size. If omitted, default to 64. \
+5. `hardness`: \
+How hard is to mine this block. Default value is 2. \
+6. `resistance`: \
+How much the block is resistant to explosion. Default value is 10. \
+7. `slipperiness`: \
+Default value is 0.6. Examples: Common Blocks: 0.6, ice: 0.98. \
+8. `stepSound`: \
+The sound that makes when you walk on this block. [Step sound list](https://github.com/rikka0w0/CustomItems/blob/master/src/main/java/me/otho/customItems/block/SoundTypeLookUp.java) Default value is "stone". \
+6. `harvestLevel`: \
+The level of the pickaxe needed to mine the block. This doesn’t apply to shovel blocks or axe blocks. Default value is 0.
+7. `toolClass`: \
+The tool to mine this block, can be: "axe", "pickel" or "shovel".
