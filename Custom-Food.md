@@ -1,4 +1,4 @@
-Food shares common field with normal items, please refer to [Normal Item](Custom-Item).
+Food shares commons field with normal items, please refer to [Normal Item](Custom-Item).
 
 # Unique fields
 1. `alwaysEdible`:
