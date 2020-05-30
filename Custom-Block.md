@@ -11,3 +11,7 @@ This is the name which can be referenced by other in-game objects. Although bein
 Set texture of all sides. Format should be "<namespace>:<path>/<textureFileName>". If <namespace> is omitted, the default namespace `customitems` will be used, in this case, the game looks for textures in `.minecraft/resourcepacks/customitems_resources` and `.minecraft/resourcepacks/customitems_generated`. <path> is unnecessary in most case, unless you want to specify the full path of a texture file. The <textureFileName> should not contain file name extensions like `.png`. Examples: \
 1. A texture in `.minecraft/resourcepacks/customitems_resources/assets/customitems/textures/block`: `"textureName":"prismarine_bricks"`
 1. A vanilla texture: `"textureName":"minecraft:stone"`
+
+Same rule applies to sub fields of `multipleTextures`. The `multipleTextures` contains 6 sub fields: ypos, yneg, xpos, xneg, zpos and zneg. They controlls the texture of each side of the block. For a normal block, `multipleTextures` takes priority over `textureName`. For other block types, please refer to their sections.
+
+# Other Optional fields
