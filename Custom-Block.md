@@ -18,21 +18,35 @@ Same rule applies to sub fields of `multipleTextures`. The `multipleTextures` co
 1. `renderLayer`: \
 On which layer Minecraft should render the block. Valid options are: `solid`(no alpha), `cutout`(fully transparent or opaque), `cutout_mipped`(fully transparent or opaque), `translucent` (true alpha, can handle semi-transpart) and `translucent_no_crumbling`.
 1. `creativeTab`: \
-What item group (used to be called a creative tab) the block will show up in. If omitted, the item will be added to the default tab of the mod. \
+What item group (used to be called a creative tab) the block will show up in. If omitted, the item will be added to the default tab of the mod.
 1. `registerOrder`: \
-Controls the order of the item shown in the item group. If omitted, the order is random. \
+Controls the order of the item shown in the item group. If omitted, the order is random.
 1. `maxStackSize`: \
-Value Range: (Min:1, Max:64) - The max stack size. If omitted, default to 64. \
+Value Range: (Min:1, Max:64) - The max stack size. If omitted, default to 64.
 1. `hardness`: \
-How hard is to mine this block. Default value is 2. \
+How hard is to mine this block. Default value is 2.
 1. `resistance`: \
-How much the block is resistant to explosion. Default value is 10. \
+How much the block is resistant to explosion. Default value is 10.
 1. `slipperiness`: \
-Default value is 0.6. Examples: Common Blocks: 0.6, ice: 0.98. \
+Default value is 0.6. Examples: Common Blocks: 0.6, ice: 0.98.
 1. `stepSound`: \
-The sound that makes when you walk on this block. ([Step sound list](https://github.com/rikka0w0/CustomItems/blob/master/src/main/java/me/otho/customItems/block/SoundTypeLookUp.java)) Default value is "stone". \
+The sound that makes when you walk on this block. ([Step sound list](https://github.com/rikka0w0/CustomItems/blob/master/src/main/java/me/otho/customItems/block/SoundTypeLookUp.java)) Default value is "stone".
 1. `material`: \
 Sets the block to a particular material. ([Material list](https://github.com/rikka0w0/CustomItems/blob/master/src/main/java/me/otho/customItems/block/MaterialLookUp.java)) Default value is "rock".
+1. `isOpaque`: \
+his sets wheather the block does not allow light pass through it. Default value is true. \
+1. `lightOpacity`: \
+Value Range: (min: 0, max: 255) - This sets how light travels trough a block. Default value is 2. Example: Water has a value of 3.
+1. `lightLevel`: \
+Value Range: (min: 0, max: 15) - This sets the light level from a block. The value reflects light levels. Default value is 0.
+1. `flammability`: \
+Value Range: (min: 0) - Set how quickly a block can potentially catch fire. Default value is 0. \
+__Note: These values are relative values, not exact time values. For more information click here. [Minecraft fire info](https://minecraft.gamepedia.com/Fire#Burning_blocks)__
+1. `fireEncouragement`: \
+Value Range: (min: 0) - Set the block’s ability to sustain adjacent fire. Default value is 0. \
+__Note: These values are relative values, not exact time values. For more information click here. [Minecraft fire info](https://minecraft.gamepedia.com/Fire#Burning_blocks)__
+
+
 1. `harvestLevel`: \
 The level of the pickaxe needed to mine the block. This doesn’t apply to shovel blocks or axe blocks. Default value is 0.
 1. `toolClass`: \
