@@ -45,9 +45,30 @@ __Note: These values are relative values, not exact time values. For more inform
 1. `fireEncouragement`: \
 Value Range: (min: 0) - Set the block’s ability to sustain adjacent fire. Default value is 0. \
 __Note: These values are relative values, not exact time values. For more information click here. [Minecraft fire info](https://minecraft.gamepedia.com/Fire#Burning_blocks)__
-
-
+1. `isCollidable`: \
+Can the block block movements? Default value is true.
 1. `harvestLevel`: \
 The level of the pickaxe needed to mine the block. This doesn’t apply to shovel blocks or axe blocks. Default value is 0.
 1. `toolClass`: \
 The tool to mine this block, can be: "axe", "pickel" or "shovel".
+
+# Item Drops (Optional, for block loot table generation)
+1. `breaks`: \
+If the block breaks when harvested without silkTouch, like glass. Default value is false.
+1. `canSilkHarvest`: \
+If harvested with a silktouch enchanted tool, will it drop the block or not? Set this to true and it will be destroyed glass like blocks. Default value is false.
+1. `dropItemName`: \
+The name of the item that is dropped when harvesting this block. If there is a item set, the block won`t drop an item block of this block. Example: `"dropItemName": "minecraft:diamond"`.
+
+The these three fields are used for block loot table generation, its combination controls the drop behavior of the block drop:
+```
+                                                          Normal drop    | Silk touch drop  | Example
+dropItemName not set, canSilkHarvest=false, breaks=false: original block | original block   | Wood
+dropItemName not set, canSilkHarvest=true , breaks=false: original block | original block   | Wood
+dropItemName is set , canSilkHarvest=false, breaks=false: dropItemName   | dropItemName     |
+dropItemName is set , canSilkHarvest=true , breaks=false: dropItemName   | original block   | Coal ore
+dropItemName not set, canSilkHarvest=false, breaks=true : NOTHING        | NOTHING          |
+dropItemName not set, canSilkHarvest=true , breaks=true : NOTHING        | original block   | Glass
+dropItemName is set , canSilkHarvest=false, breaks=true : NOTHING        | NOTHING          |
+dropItemName is set , canSilkHarvest=true , breaks=true : NOTHING        | dropItemName     |
+```
