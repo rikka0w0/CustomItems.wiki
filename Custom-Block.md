@@ -14,6 +14,8 @@ Set texture of all sides. Format should be "<namespace>:<path>/<textureFileName>
 
 Same rule applies to sub fields of `multipleTextures`. The `multipleTextures` contains 6 sub fields: ypos, yneg, xpos, xneg, zpos and zneg. They controlls the texture of each side of the block. `multipleTextures` takes priority over `textureName`. __If both fields are unset, the game will use the `registryName` to locate the texture, this is called the default texture.__
 
+__Texture names should only contains lower case letters, `/`, `_` and `.`__
+
 # Other Optional fields
 1. `renderLayer`: \
 On which layer Minecraft should render the block. Valid options are: `solid`(no alpha), `cutout`(fully transparent or opaque), `cutout_mipped`(fully transparent or opaque), `translucent` (true alpha, can handle semi-transpart) and `translucent_no_crumbling`.
