@@ -3,6 +3,8 @@ Type tag: "helmets", "chestplates", "leggings" or "boots"
 Armor shares commons field with normal items, please refer to [Normal Item](Custom-Item).
 
 # Unique fields
+1. `armorTexture`:
+Determines the armor texture. The texture file will be: `resourcepacks/customitems_resources/assets/customitems/textures/models/armor/<armorTexture>_layer_1.png` and `<armorTexture>_layer_2.png`. __This field is compulsory! Leaving this field unset will crash the game!__
 1. `durability`:
 How much it can take before breaking. Default value is 5.
 1. `enchantability`:
