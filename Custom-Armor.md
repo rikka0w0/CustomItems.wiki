@@ -10,7 +10,7 @@ How much damage will be reduced when damaged. This is also know as Defence Point
 1. `toughness`:
 Only diamond armors have toughness. Default value is 0.
 1. `equipSound`:
-The sound played when equipped by the player. Default value is nothing. 
+The sound played when equipped by the player. Default value is nothing. [List](https://mcforge.readthedocs.io/en/latest/effects/sounds/)
 1. `repairMaterial`:
 The material used to repair the armor. Example:
 ```
@@ -20,7 +20,7 @@ The material used to repair the armor. Example:
 ```
 ```
 "repairMaterial": {
-      "tag": "minecraft:fence"
+      "tag": "forge:gems/diamond"
 }
 ```
 Refer to [Forge Ingredients](https://mcforge.readthedocs.io/en/latest/utilities/recipes/)
