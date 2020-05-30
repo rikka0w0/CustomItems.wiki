@@ -28,3 +28,26 @@ The material used to repair the armor. Example:
 }
 ```
 Refer to [Forge Ingredients](https://mcforge.readthedocs.io/en/latest/utilities/recipes/)
+
+#Example
+```
+    "helmets": [
+        {
+            "name": "Dark Helmet",
+            "armorTexture": "dark_armor",
+            "durability": 1,
+            "reduction": 1,
+            "enchantability": 30
+        }
+    ],
+    "chestplates": [
+        {
+            "name": "Dark Chestplate",
+            "registryName": "dark_chestplate",
+            "armorTexture": "dark_armor",
+            "durability": 1,
+            "reduction": 1,
+            "enchantability": 30
+        }
+    ]
+```
