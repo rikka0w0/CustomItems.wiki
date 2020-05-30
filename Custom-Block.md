@@ -96,3 +96,49 @@ The textures can set by `multipleTextures`: yneg for bottom, ypos for top and zn
 The textures can set by `multipleTextures`: ypos for the front and zneg for edges. Fallback to `textureName` or the default texture is supported.
 ## `door`
 The textures can set by `multipleTextures`: ypos for the upper half and yneg for the lower half. Fallback to `textureName` or the default texture is supported, although highly not recommended.
+
+#Example:
+```
+{
+    "blocks":
+    [
+        {
+            "name": "Block 1",
+            "registryName": "block_1",
+            "textureName": "block1texturename"
+        },
+        {
+            "name": "Block2",
+            "material": "rock",
+            "hardness": 1,
+            "resistance": 2,
+            "lightLevel": 0.2,
+            "harvestLevel": 0,
+            "dropItemName": "minecraft:apple",
+            "minItemDrop": 5,
+            "maxItemDrop": 10,
+            "eachExtraItemDropChance": 75,
+            "multipleTextures":{
+                "yneg":"side_1",
+                "ypos":"side_2",
+                "zneg":"side_3",
+                "zpos":"side_4",
+                "xneg":"side_5",
+                "xpos":"side_6"
+            }
+        },
+        ...
+        {
+            "name": "Block X",
+            "creativeTab": "Random Tab",
+            "textureName": "BlockXTextureName",
+            "material": "Material",
+            "toolClass":"ToolClass",
+            "hardness": 0,
+            "resistance": 0,
+            "lightLevel": 0,
+            "harvestLevel": 0
+        }
+    ]
+}
+```
