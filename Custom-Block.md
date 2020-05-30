@@ -15,3 +15,6 @@ Set texture of all sides. Format should be "<namespace>:<path>/<textureFileName>
 Same rule applies to sub fields of `multipleTextures`. The `multipleTextures` contains 6 sub fields: ypos, yneg, xpos, xneg, zpos and zneg. They controlls the texture of each side of the block. For a normal block, `multipleTextures` takes priority over `textureName`. For other block types, please refer to their sections.
 
 # Other Optional fields
+`creativeTab`: What item group (used to be called a creative tab) the block will show up in. If omitted, the item will be added to the default tab of the mod. \
+`registerOrder`: Controls the order of the item shown in the item group. If omitted, the order is random.
+`maxStackSize`: Value Range: (Min:1, Max:64) - The max stack size. If omitted, default to 64.
