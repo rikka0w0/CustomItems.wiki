@@ -1,0 +1,26 @@
+Armor shares commons field with normal items, please refer to [Normal Item](Custom-Item).
+
+# Unique fields
+1. `durability`:
+How much it can take before breaking. Default value is 5.
+1. `enchantability`:
+How easily will the tool be enchanted. For information on the standard tools enchantability, refer to the [Minecraft wiki](https://minecraft.gamepedia.com/Enchanting/Mechanics#Step_One_-_Applying_modifiers_to_the_enchantment_level). Default value is 15.
+1. `reduction`:
+How much damage will be reduced when damaged. This is also know as Defence Points. For information on the standard armor damage reduction, refer to the [Minecraft wiki](https://minecraft.gamepedia.com/Enchanting/Mechanics#Step_One_-_Applying_modifiers_to_the_enchantment_level). Default value is 2.
+1. `toughness`:
+Only diamond armors have toughness. Default value is 0.
+1. `equipSound`:
+The sound played when equipped by the player. Default value is nothing. 
+1. `repairMaterial`:
+The material used to repair the armor. Example:
+```
+"repairMaterial": {
+      "item": "minecraft:redstone"
+}
+```
+```
+"repairMaterial": {
+      "tag": "minecraft:fence"
+}
+```
+Refer to [Forge Ingredients](https://mcforge.readthedocs.io/en/latest/utilities/recipes/)
